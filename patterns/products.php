@@ -6,8 +6,9 @@
  * Keywords: products, shop, woocommerce, featured
  * Viewport Width: 1400
  *
- * Shows live WooCommerce products when the store is active and a styled
- * preview grid otherwise, so the homepage never looks empty.
+ * Shows the newest WooCommerce products (Product Collection block) when the
+ * store is active, and a styled preview grid otherwise, so the homepage never
+ * looks empty.
  *
  * @package Drina
  */
@@ -33,13 +34,16 @@ $drina_demo_products = array(
 <!-- /wp:group -->
 
 <?php if ( class_exists( 'WooCommerce' ) ) : ?>
-<!-- wp:group {"align":"wide","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide">
-<!-- wp:shortcode -->
-[products limit="4" columns="4" orderby="date" order="DESC"]
-<!-- /wp:shortcode -->
+<!-- wp:woocommerce/product-collection {"queryId":30,"query":{"perPage":4,"pages":1,"offset":0,"postType":"product","order":"desc","orderBy":"date","search":"","exclude":[],"inherit":false,"taxQuery":[],"isProductCollectionBlock":true,"featured":false,"woocommerceOnSale":false,"woocommerceStockStatus":["instock","outofstock","onbackorder"],"woocommerceAttributes":[],"woocommerceHandPickedProducts":[]},"tagName":"div","displayLayout":{"type":"flex","columns":4,"shrinkColumns":true},"collection":"woocommerce/product-collection/new-arrivals","align":"wide"} -->
+<div class="wp-block-woocommerce-product-collection alignwide">
+<!-- wp:woocommerce/product-template -->
+<!-- wp:woocommerce/product-image {"isDescendentOfQueryLoop":true,"style":{"border":{"radius":"var:custom|radius|medium"}}} /-->
+<!-- wp:post-title {"level":3,"isLink":true,"style":{"spacing":{"margin":{"top":"var:preset|spacing|30","bottom":"0.25rem"}}},"fontSize":"medium","__woocommerceNamespace":"woocommerce/product-collection/product-title"} /-->
+<!-- wp:woocommerce/product-price {"isDescendentOfQueryLoop":true,"fontSize":"small"} /-->
+<!-- wp:woocommerce/product-button {"isDescendentOfQueryLoop":true,"fontSize":"small"} /-->
+<!-- /wp:woocommerce/product-template -->
 </div>
-<!-- /wp:group -->
+<!-- /wp:woocommerce/product-collection -->
 <?php else : ?>
 <!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
 <div class="wp-block-columns alignwide">
