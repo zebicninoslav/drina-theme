@@ -1,0 +1,83 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Stone",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "base",
+					"name": "Paper",
+					"color": "#FAFAF8"
+				},
+				{
+					"slug": "base-2",
+					"name": "Pebble",
+					"color": "#EFEFEB"
+				},
+				{
+					"slug": "contrast",
+					"name": "Graphite",
+					"color": "#1A1C1E"
+				},
+				{
+					"slug": "contrast-2",
+					"name": "Ash",
+					"color": "#5B6066"
+				},
+				{
+					"slug": "primary",
+					"name": "Graphite",
+					"color": "#1A1C1E"
+				},
+				{
+					"slug": "primary-soft",
+					"name": "Fog",
+					"color": "#E4E6E8"
+				},
+				{
+					"slug": "accent",
+					"name": "Lake",
+					"color": "#3E6A8A"
+				},
+				{
+					"slug": "line",
+					"name": "Line",
+					"color": "#DEDFDB"
+				}
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "600",
+					"letterSpacing": "-0.03em",
+					"fontFamily": "var(--wp--preset--font-family--body)"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontWeight": "600"
+				}
+			},
+			"core/quote": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontStyle": "normal"
+				}
+			},
+			"core/pullquote": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--body)",
+					"fontStyle": "normal",
+					"fontWeight": "500"
+				}
+			}
+		}
+	}
+}

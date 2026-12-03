@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Night River",
+	"settings": {
+		"color": {
+			"palette": [
+				{ "slug": "base", "name": "Night", "color": "#101713" },
+				{ "slug": "base-2", "name": "Deep", "color": "#17211C" },
+				{ "slug": "contrast", "name": "Moon", "color": "#EEF0EA" },
+				{ "slug": "contrast-2", "name": "Fog", "color": "#A7B0AA" },
+				{ "slug": "primary", "name": "Moss", "color": "#9CC7AE" },
+				{ "slug": "primary-soft", "name": "Current", "color": "#1C2B24" },
+				{ "slug": "accent", "name": "Ember", "color": "#E08A5C" },
+				{ "slug": "line", "name": "Line", "color": "#26322C" }
+			]
+		}
+	},
+	"styles": {
+		"elements": {
+			"button": {
+				"color": { "background": "var(--wp--preset--color--primary)", "text": "var(--wp--preset--color--base)" },
+				":hover": { "color": { "background": "var(--wp--preset--color--contrast)", "text": "var(--wp--preset--color--base)" } }
+			},
+			"link": { "color": { "text": "var(--wp--preset--color--primary)" } }
+		}
+	}
+}

@@ -1,0 +1,74 @@
+/*
+Theme Name: Drina
+Theme URI: https://github.com/zebicninoslav/drina-theme
+Author: Ninoslav Zebic
+Author URI: https://zebicninoslav.github.io/
+Description: A premium block theme for outdoor and handmade goods stores. Built entirely on theme.json, block patterns and style variations, with first-class WooCommerce support and zero render-blocking JavaScript.
+Requires at least: 6.6
+Tested up to: 6.9
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: drina
+Tags: e-commerce, blog, full-site-editing, block-patterns, block-styles, style-variations, wide-blocks, editor-style, custom-colors, custom-menu, featured-images, one-column, two-columns, three-columns, translation-ready
+*/
+
+/*
+ * Almost all styling lives in theme.json. This file only holds the few
+ * things theme.json cannot express yet.
+ */
+
+/* Smooth, accessible defaults */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+::selection {
+	background: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+h1, h2, h3, .wp-block-post-title { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+/* Interactive transitions */
+a,
+.wp-element-button,
+.wp-block-button__link {
+	transition: color var(--wp--custom--transition), background-color var(--wp--custom--transition), border-color var(--wp--custom--transition);
+}
+
+/* Sticky, translucent header */
+.drina-header {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	backdrop-filter: blur(12px) saturate(140%);
+	-webkit-backdrop-filter: blur(12px) saturate(140%);
+	background-color: color-mix(in srgb, var(--wp--preset--color--base) 82%, transparent) !important;
+}
+.admin-bar .drina-header { top: var(--wp-admin--admin-bar--height, 0); }
+
+/* Eyebrow label used across patterns */
+.is-style-drina-eyebrow,
+.drina-eyebrow {
+	font-family: var(--wp--preset--font-family--body);
+	font-size: 0.78rem !important;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--accent);
+}
+
+/* Image zoom on hover inside linked cards */
+.drina-card-media { overflow: hidden; border-radius: var(--wp--custom--radius--medium); }
+.drina-card-media img { transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.drina-card:hover .drina-card-media img { transform: scale(1.04); }
+@media (prefers-reduced-motion: reduce) { .drina-card-media img { transition: none; } }
+
+/* Footer link lists: no bullets */
+footer .wp-block-list { list-style: none; }
+footer .wp-block-list a { text-decoration: none; opacity: 0.85; }
+footer .wp-block-list a:hover { opacity: 1; text-decoration: underline; }
