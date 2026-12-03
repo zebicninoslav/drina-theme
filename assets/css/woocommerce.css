@@ -92,3 +92,23 @@
 .wc-block-components-product-rating__stars span::before {
 	color: var(--wp--preset--color--accent);
 }
+
+/* Product Collection block (homepage) */
+.wp-block-woocommerce-product-collection .wc-block-product {
+	text-align: left;
+}
+.wp-block-woocommerce-product-collection .wp-block-post-title a {
+	color: var(--wp--preset--color--contrast);
+	text-decoration: none;
+	font-family: var(--wp--preset--font-family--heading);
+}
+.wp-block-woocommerce-product-collection .wp-block-post-title a:hover {
+	color: var(--wp--preset--color--accent);
+}
+.wp-block-woocommerce-product-collection .wc-block-components-product-image {
+	overflow: hidden;
+	border-radius: var(--wp--custom--radius--medium);
+}
+.wp-block-woocommerce-product-collection .wp-block-button__link {
+	margin-top: 0.75rem;
+}
